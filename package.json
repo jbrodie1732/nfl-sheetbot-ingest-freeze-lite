@@ -1,0 +1,16 @@
+{
+  "name": "nfl-sheetbot-ingest-freeze-lite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node tasks/ingest_week.js",
+    "freeze": "node tasks/freeze_week.js",
+    "verify": "node tasks/verify_week.js",
+    "open-now": "node tasks/open_now.js",
+    "results": "node tasks/ingest_results.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.0",
+    "node-fetch": "3.3.2"
+  }
+}
